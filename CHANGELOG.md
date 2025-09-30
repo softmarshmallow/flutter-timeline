@@ -27,3 +27,5 @@ Timeline(
 ## [1.0.1] - Formatted files and added repository to Pubspec.yaml
 
 ## [1.0.2] - Version update, and example updated
+
+## [1.0.3] - Minor code maintenance and version updates
