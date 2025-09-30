@@ -21,3 +21,11 @@ Timeline(
 ## [0.1.1+13] - supports `reverse:true`
 
 ## [0.3.0] - Add null safety support
+
+## [1.0.0] - Changed to flutter_timeline_plus (updated code)
+
+## [1.0.1] - Formatted files and added repository to Pubspec.yaml
+
+## [1.0.2] - Version update, and example updated
+
+## [1.0.3] - Minor code maintenance and version updates
