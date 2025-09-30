@@ -28,7 +28,7 @@ title: flutter timeline
 
 ```yaml
 dependencies:
-  flutter_timeline_plus: latest
+  flutter_timeline_plus: ^1.0.3
 ```
 
 ## usage
